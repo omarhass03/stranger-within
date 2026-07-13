@@ -1,0 +1,109 @@
+Status,Duration (in seconds),Finished,ResponseId,Q32,CHOICE_1,CHOICE_2,CHOICE_3,CHOICE_4,CHOICE_5,CHOICE_6,CONF_1_1,CONF_3_1,CONF_5_1,CONF_2_1,CONF_4_1,CONF_6_1,PRICE_1P,PRICE_1D,PRICE_2P,PRICE_2D,PRICE_3P,PRICE_3D,PRICE_4P,PRICE_4D,PRICE_5P,PRICE_5D,PRICE_6P,PRICE_6D,Q33,Split
+Response Type,Duration (in seconds),Finished,Response ID,I have read the above and agree to take part:,"Which of these two bets would you rather play?
+
+
+	Bet A: 95% chance to win €4 (otherwise €0)
+	Bet B: 40% chance to win €10 (otherwise €0)","Which of these two bets would you rather play?
+
+ 
+
+	Bet A: 90% chance to win €6 (otherwise €0)
+	Bet B: 35% chance to win €16 (otherwise €0)","Which of these two bets would you rather play?
+ 
+
+	Bet A: 85% chance to win €8 (otherwise €0)
+	Bet B: 30% chance to win €24 (otherwise €0)","Which of these two bets would you rather play?
+ 
+
+	Bet A: 97% chance to win €3 (otherwise €0)
+	Bet B: 30% chance to win €10 (otherwise €0)","Which of these two bets would you rather play?
+ 
+
+	Bet A: 80% chance to win €5 (otherwise €0)
+	Bet B: 25% chance to win €16 (otherwise €0)","Which of these two bets would you rather play?
+ 
+
+	Bet A: 92% chance to win €7 (otherwise €0)
+	Bet B: 33% chance to win €20 (otherwise €0)","Earlier you chose between these two bets: Bet A: 95% win €4 vs. Bet B: 40% win €10 How sure are you that you picked the bet you genuinely prefer? - From 0 to 100, how sure are you?","Earlier you chose between these two bets: Bet A: 85% win €8 vs. Bet B: 30% win €24 How sure are you that you picked the bet you genuinely prefer? - From 0 to 100, how sure are you?","Earlier you chose between these two bets: Bet A: 80% win €5 vs. Bet B: 25% win €16 How sure are you that you picked the bet you genuinely prefer? - From 0 to 100, how sure are you?","Earlier you chose between these two bets: Bet A: 90% win €6  vs. Bet B: 35% win €16 How sure are you that you picked the bet you genuinely prefer? - From 0 to 100, how sure are you?","Earlier you chose between these two bets: Bet A: 97% win €3 vs. Bet B: 30% win €10 How sure are you that you picked the bet you genuinely prefer? - From 0 to 100, how sure are you?","Earlier you chose between these two bets: Bet A: 92% win €7 vs. Bet B: 33% win €20 How sure are you that you picked the bet you genuinely prefer? - From 0 to 100, how sure are you?",You own this bet: 95% chance to win €4 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 40% chance win €10 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 90% chance win €6 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 35% chance win €16 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 85% chance win €8 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 30% chance win €24 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 97% chance win €3 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 30% chance win €10 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 80% chance win €5 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 25% chance win €16 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 92% chance win €7 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,You own this bet: 33% chance win €20 (otherwise €0). What is the lowest price (in €) you would sell it for? €____,"Before today, had you come across the idea that people sometimes choose one gamble but then put a higher price on a different one (a 'preference reversal')",Split
+"{""ImportId"":""status""}","{""ImportId"":""duration""}","{""ImportId"":""finished""}","{""ImportId"":""_recordId""}","{""ImportId"":""QID35""}","{""ImportId"":""QID4""}","{""ImportId"":""QID5""}","{""ImportId"":""QID6""}","{""ImportId"":""QID7""}","{""ImportId"":""QID8""}","{""ImportId"":""QID9""}","{""ImportId"":""QID10_1""}","{""ImportId"":""QID11_1""}","{""ImportId"":""QID13_1""}","{""ImportId"":""QID14_1""}","{""ImportId"":""QID15_1""}","{""ImportId"":""QID16_1""}","{""ImportId"":""QID21_TEXT""}","{""ImportId"":""QID23_TEXT""}","{""ImportId"":""QID24_TEXT""}","{""ImportId"":""QID25_TEXT""}","{""ImportId"":""QID26_TEXT""}","{""ImportId"":""QID27_TEXT""}","{""ImportId"":""QID28_TEXT""}","{""ImportId"":""QID29_TEXT""}","{""ImportId"":""QID30_TEXT""}","{""ImportId"":""QID31_TEXT""}","{""ImportId"":""QID32_TEXT""}","{""ImportId"":""QID33_TEXT""}","{""ImportId"":""QID34""}","{""ImportId"":""Split""}"
+Survey Preview,121,True,R_2OGXaT2FgunZFII,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,71,72,68,,,,4,8,5,6,6,7,3,3,4,4,6,5,Yes,A
+Survey Preview,3,True,R_21siHY6bGMasjiF,"No, I do not agree to take part",,,,,,,,,,,,,,,,,,,,,,,,,,
+Survey Preview,81,True,R_8mjEgBllnuonSLJ,"Yes, I agree to take part",Bet A,Bet B,Bet A,Bet A,Bet A,Bet A,,,,90,78,92,5,4,6,4,6,3,2,5,4,4,5,4,No,B
+IP Address,287,True,R_8d670NZYnj8qqqJ,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,77,74,74,,,,4,5,5,6,7,8,3,4,4,5,7,7,Yes,A
+IP Address,340,True,R_8PA1WLmuWFJsN8D,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,96,89,94,3.7,4,5,5,6.5,6,3,3,4,4,6,6,Yes,B
+IP Address,342,True,R_8Jt9jLesbrXxnMn,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,85,85,86,,,,4,10,6,16,8,24,3,10,5,16,7,20,No,A
+IP Address,218,True,R_8PhLw37kImWmpcl,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,70,30,87,4,5,5,8,6,8,3,6,3,3,5,12,Yes,B
+IP Address,416,True,R_8EFzFgHAqf6fOS9,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet B,Bet A,Bet B,70,60,43,,,,4,3,4,6,5,4,2,2,3,4,5,8,Yes,A
+IP Address,409,True,R_8k7JzLLTjdJYzk6,"Yes, I agree to take part",Bet A,Bet A,Bet B,Bet B,Bet B,Bet A,,,,15,15,11,3.7,4,5.5,8,6,8,2.8,3,3,5,6,7,Yes,B
+IP Address,312,True,R_8AX7zy1FaWoqf9M,"Yes, I agree to take part",Bet B,Bet B,Bet A,Bet B,Bet B,Bet B,90,60,75,,,,3,4,4,7,5,8,3,5,5,10,6,10,Not Sure,A
+IP Address,496,True,R_8oXhs2yXq63LrAw,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,100,60,100,,,,4,4,6,4,6,8,3,3,4,4,7,6,No,A
+IP Address,417,True,R_9h4tQLrojfgmXXH,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,23,19,21,,,,14,10,5,8,3,10,1,15,16,11,6,13,Not Sure,A
+IP Address,437,True,R_4xaHC09qmA4Ecql,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,87,79,73,,,,3,5,5,4,6,10,2,5,3,4,6,6,No,A
+IP Address,216,False,R_2dgLz6ZkVyheyHK,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet B,Bet A,Bet A,,,,,,,,,,,,,,,,,,,,
+IP Address,6495,False,R_2oBjjqzlHp88Fs4,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,,,,,,,,,,,,,,,,,
+IP Address,442,True,R_2qw8XK33BSRJeUR,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet B,Bet B,Bet B,,,,20,22,24,4,4,6,5,7,7,2.90,5,4.5,5,7,10,No,B
+IP Address,385,True,R_8GTGWEqZU8G0pyk,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet B,Bet B,Bet B,,,,100,100,100,4,5,5,8,7,12,3,5,4,7,6.5,10,No,B
+IP Address,188,True,R_2KUql0F54sOJmiB,"Yes, I agree to take part",Bet B,Bet A,Bet B,Bet A,Bet A,Bet B,100,78,100,,,,1,3,1,4,1,7,5,5,8,2,1,5,Yes,A
+IP Address,528,True,R_9YJHDlgECdN0b0Q,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,92,94,90,,,,5,7,5,5,4,10,2,5,5,6,5,15,Yes,A
+IP Address,133,True,R_4jOkRicb4GT2xih,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,100,100,100,4,10,6,16,8,24,3,10,5,16,7,20,Not Sure,B
+IP Address,121,True,R_9wdxZry9swmBLtV,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,100,100,100,,,,1,1,1,6,18,30,0,3,1,16,1,4,Yes,A
+IP Address,169,True,R_4TyOP9R58FwtbC5,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,75,90,61,2,5,10,5,6,20,20,9,3,30,5,20,Not Sure,B
+IP Address,176,True,R_4VJ5UuZ7xjQui5H,"Yes, I agree to take part",Bet B,Bet A,Bet B,Bet B,Bet B,Bet B,,,,52,87,29,4,5,3,5,3,2,3,5,5,6,3,15,No,B
+IP Address,831,True,R_9qsG2l4U72KuTLm,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,76,74,73,2,5,3,8,4,10,2,5,2,8,5,7,Not Sure,B
+IP Address,350,True,R_4WJbNXDHmltDHyK,"Yes, I agree to take part",Bet A,Bet A,Bet B,Bet A,Bet B,Bet B,82,90,89,,,,3,7,4,12,5,18,2,8,4,15,4,15,Not Sure,A
+IP Address,385,True,R_9ibmwYmpvmUSvMB,"Yes, I agree to take part",Bet A,Bet B,Bet A,Bet A,Bet A,Bet A,,,,71,54,79,1,5,4,10,5,15,2,5,4,1,7,10,Not Sure,B
+IP Address,345,True,R_8LCYQVX9zRgwqY1,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,100,100,100,4,3,5,8,6,6,3,3,4,4,6,7,Not Sure,B
+IP Address,1117,True,R_9UatvpHCd7VXhSx,"Yes, I agree to take part",Bet B,Bet B,Bet A,Bet A,Bet A,Bet B,40,36,40,,,,2,5,7,15,5,20,2,5,10,15,5,15,Not Sure,A
+IP Address,570,True,R_4q9THRyQx7pqIYV,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet B,Bet A,100,100,100,,,,2,5,4,4,4,5,1,2,2,4,5,4,Yes,A
+IP Address,377,True,R_2pGRS7tKbYPIKlE,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet B,Bet A,Bet A,53,95,100,,,,4,5,5,20,5,20,3,10,5,20,5,10,Not Sure,A
+IP Address,394,True,R_2P7Dy1iGkx2ZXyp,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet B,Bet A,Bet A,,,,60,70,59,3.75,4,5.75,6,7,6,2.75,3,4,4.5,6.75,6.6,Not Sure,B
+IP Address,710,True,R_8Qg9JXk56zo6lZB,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet A,Bet B,Bet B,,,,100,72,100,3.5,6,4,15,4,12,2.5,3,4,8,6,10,Not Sure,B
+IP Address,273,True,R_9BEIMsPxZP1CZdT,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,100,100,100,,,,2,5,3,8,4,10,1,5,2,8,3,12,Yes,A
+IP Address,2313,True,R_9HYo9BKAMgvIOqE,"Yes, I agree to take part",Bet A,Bet B,Bet B,Bet A,Bet B,Bet A,,,,96,100,99,3,3,2,5,6,5,3,4,4,4,5,4,Yes,B
+IP Address,292,True,R_4VYvS7LXy1DSoPT,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet A,Bet A,Bet A,,,,50,70,99,3,2,4,7,6,10,2,5,3.5,7,5,10,Not Sure,B
+IP Address,674,True,R_23EHl6y7NrJVQfA,"Yes, I agree to take part",Bet A,Bet A,Bet B,Bet A,Bet B,Bet A,18,22,32,,,,4,5,6,8,8,30,10,8,5,16,7,30,No,A
+IP Address,358,True,R_29XJ285Ez2urXpf,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,90,98,100,3,4,5,6,5,10,3,1,3,7,6,9,Not Sure,B
+IP Address,359,True,R_27NWirAjylwB6KD,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,47,31,52,,,,30,30,30,30,30,30,30,20,30,30,30,25,No,A
+IP Address,302,True,R_2155hnJ2NPDQIcW,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet A,Bet B,Bet B,100,100,100,,,,2.5,4,5,8,5,8,2,6,4,6,5,8,Not Sure,A
+IP Address,176,True,R_4MQdBZxHyC75LNd,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,100,100,100,8,14,12,22,11,30,5,14,7,20,9,30,Yes,B
+IP Address,247,True,R_9sypC4rsh9z70ja,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet B,Bet B,60,60,80,,,,4,7,6,10,5,20,3,10,5,16,7,15,No,A
+IP Address,290,True,R_88iv5i92BZpAt8t,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,100,100,100,,,,4,5,6,8,8,12,5,5,5,8,7,10,No,A
+IP Address,649,True,R_2ADjoie2KFkwQtr,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,95,91,93,4,2,4,4,2,5,3,3,2,4,5,5,No,B
+IP Address,393,True,R_87KkktR4VhNxJJz,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet B,Bet B,Bet B,,,,89,94,94,30,30,20,30,16,30,15,20,20,30,30,30,Not Sure,B
+IP Address,292,True,R_4QXkCWS8L8i6Gz2,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet B,Bet A,Bet A,,,,84,74,87,2,4,4,5,3,6,2,3,3,6,2,15,Not Sure,B
+IP Address,332,True,R_8gdLHlo2fnexUoF,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,90,82,81,,,,3,6,5,6,5,15,2.5,4,4,10,6,10,No,A
+IP Address,168,True,R_47qSYYvFLDhlGpc,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,96,92,95,2,5,3,8,6,18,2,6,3,6,4,12,Not Sure,B
+IP Address,391,True,R_84l5KebVxx0AvP3,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,74,68,82,,,,4,10,20,20,10,24,3,10,15,16,20,20,No,A
+IP Address,689,True,R_9Rl9LO6DNvPvXLH,"Yes, I agree to take part",Bet A,Bet B,Bet A,Bet B,Bet B,Bet B,,,,97,95,100,30,30,30,30,30,30,27,30,30,30,30,30,Not Sure,B
+IP Address,219,True,R_8gB0yAnvtUUibAv,"Yes, I agree to take part",Bet A,Bet B,Bet B,Bet A,Bet A,Bet B,45,51,53,,,,3,9,5,15,7,23,5,9,4,15,6,18,Not Sure,A
+IP Address,153,True,R_8t4pUPz574N1Kp4,"Yes, I agree to take part",Bet B,Bet A,Bet B,Bet A,Bet A,Bet B,71,88,100,,,,30,20,30,5,20,20,30,10,30,20,30,0,Yes,A
+IP Address,137,True,R_8DgmRAqKQ426Br3,"Yes, I agree to take part",Bet B,Bet B,Bet A,Bet B,Bet A,Bet B,,,,36,66,35,4,4,3,5,4,6,3,2,6,2,4,5,Yes,B
+IP Address,312,True,R_2E0OmBBDEY2kA6n,"Yes, I agree to take part",Bet A,Bet A,Bet B,Bet A,Bet A,Bet B,60,56,33,,,,3,4,5.40,5.60,6.80,7.20,2.91,3,4,4,6.44,6.60,Not Sure,A
+IP Address,366,True,R_2yBuXXwMawEgTtL,"Yes, I agree to take part",Bet B,Bet A,Bet B,Bet A,Bet B,Bet A,,,,50,51,50,3,5,5,10,6,20,2.5,5,4,10,6,15,No,B
+IP Address,715,True,R_22lDeMXsLsWgtWK,"Yes, I agree to take part",Bet A,Bet B,Bet B,Bet A,Bet B,Bet B,,,,80,100,100,3.75,3,5.25,4,5,6,2.9,2.5,4,3,5.5,5,No,B
+IP Address,515,True,R_2PbsBHrW9khaPrv,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet B,Bet A,90,87,88,,,,4,5,5,10,6,8,3,4,4,5,6,10,Not Sure,A
+IP Address,313,True,R_80ucgQaZTcb1kg3,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet B,Bet B,Bet B,,,,74,79,80,7,18,11,25,14,30,5,18,8,25,10,30,Not Sure,B
+IP Address,247,True,R_2mlAmNZzTwN2BU5,"Yes, I agree to take part",Bet A,Bet A,Bet B,Bet B,Bet B,Bet B,,,,51,50,52,0,5,1,5,2,10,0,2,1,4,2,5,Yes,B
+IP Address,291,True,R_4n0l36Qj5QroD54,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,80,75,81,5,6,7,15,9,20,5,15,8,15,6,16,Yes,B
+IP Address,586,True,R_8gncfLlAmrynK14,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet B,100,68,100,,,,4,4,6,4,7,5,3,3,5,3,7,5,No,A
+IP Address,20037,True,R_2PdvvJzy5lUfHCz,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,44,51,47,3.5,4,4,12,7.5,16,2,5,3,12,6,15,No,B
+IP Address,311,True,R_2zZu3yYQYmukIlz,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,49,52,50,,,,3,9,5,15,7,23,2,9,4,10,6,19,Not Sure,A
+IP Address,393,True,R_2VO4B7xmI5UAJLE,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet B,Bet B,Bet B,64,53,57,,,,4,10,6,16,8,24,3,10,5,16,7,20,Not Sure,A
+IP Address,341,True,R_2FjNauBRwyCXgeB,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,81,77,70,4,10,6,16,8,24,3,10,5,16,7,20,Not Sure,B
+IP Address,316,True,R_7ez9aBOlOmpoz6E,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet A,Bet A,Bet A,9,71,21,,,,4,5,6,8,7,10,3,3,5,6,7,10,Yes,A
+IP Address,282,True,R_4r0Bujb4QCEaOT7,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet B,Bet B,Bet B,,,,100,100,100,2,3,5,10,5,3,2,3,2,5,3,3,Yes,B
+IP Address,163,True,R_890KESzZGNpuhQR,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet B,Bet B,Bet B,,,,40,0,30,5,5,2,10,4,15,1,5,2.5,8,2,10,Not Sure,B
+IP Address,332,True,R_4Qmsof6usmWWzQ4,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,82,80,81,,,,20,20,20,30,30,30,20,25,20,30,25,30,Yes,A
+IP Address,1205,True,R_2fqu578uPMPnGYG,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet B,Bet A,Bet B,80,46,53,,,,4,10,6,10,8,20,3,8,5,10,7,18,No,A
+IP Address,330,True,R_85EKI892AnHKkQF,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,100,100,100,,,,4,0,6,0,0,0,3,0,0,0,7,0,Not Sure,A
+IP Address,464,True,R_82pj9RN2OXf5xlf,"Yes, I agree to take part",Bet B,Bet A,Bet B,Bet A,Bet B,Bet B,,,,80,81,77,4,9,5,14,7,20,3,9,5,14,6,18,Yes,B
+IP Address,220,True,R_2fYTDXJ73IHV7tH,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,52,59,79,4,8,4,10,8,8,3,8,5,12,5,10,Yes,B
+IP Address,2530,True,R_89CP99DMeeykpwJ,"Yes, I agree to take part",Bet A,Bet A,Bet B,Bet A,Bet A,Bet A,52,22,80,,,,3.5,3.5,4.50,4,7.5,7,2.80,2.50,3.5,3,5.5,5,Not Sure,A
+IP Address,2683,True,R_9VEj3LcCmi3tteN,"Yes, I agree to take part",Bet B,Bet B,Bet B,Bet A,Bet A,Bet B,70,60,80,,,,3,4,4,4,6,6,2.5,3,3.5,4,5.5,5,No,A
+IP Address,104,True,R_8wtPMCInv9QCdMa,"Yes, I agree to take part",Bet A,Bet B,Bet A,Bet B,Bet A,Bet B,90,86,89,,,,9,10,9,9,7,6,9,7,8,7,8,9,Yes,A
+IP Address,156,True,R_8n7VYJS17Eeagdq,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,47,55,45,3,4,5,7,6,5,2,3,3,6,6,6,No,B
+IP Address,93,True,R_2fGKZrpKOgQkOvD,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,47,51,36,,,,3,4,5,5,6,6,2,3,4,4,6,7,No,A
+IP Address,105,True,R_87kGfpfaIt8lTuV,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,36,38,25,3,4,5,6,6,12,2,3,3,4,6,7,No,B
+IP Address,59,True,R_8wW3tSaUYekOeid,"Yes, I agree to take part",Bet A,Bet A,Bet B,Bet A,Bet A,Bet A,,,,46,80,78,3,3,3,23,3,3,4,3,2,3,3,23,No,B
+IP Address,189,True,R_23x7DrHathb20cb,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,36,29,26,,,,3,4,5,6,7,8,2,3,3,4,6,8,No,A
+IP Address,136,True,R_2ZIY5kwkb3nfU00,"Yes, I agree to take part",Bet A,Bet A,Bet A,Bet A,Bet A,Bet A,,,,42,40,38,3,6,5,6,6,12,2,3,3,4,5,8,Not Sure,B

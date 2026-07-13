@@ -1,0 +1,419 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{eurosym}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{microtype}
+
+\captionsetup{font=small,labelfont=bf}
+\titlespacing*{\section}{0pt}{1.3ex plus .3ex}{0.7ex}
+\titlespacing*{\subsection}{0pt}{1.0ex plus .2ex}{0.4ex}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+
+% APA-style hanging references
+\newenvironment{apalist}{\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}%
+  \everypar{\hangindent=1.5em\hangafter=1}}{\par}
+
+\title{\vspace{-1.4cm}\bfseries The Stranger Within:\\[2pt]
+\large Can People Anticipate Their Own Preference Reversals?}
+\author{Omar Hassan\\[2pt]
+\normalsize Barcelona School of Economics\\
+\normalsize Behavioural Decision Making II}
+\date{\normalsize July 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.6cm}
+
+\begin{abstract}
+\noindent
+Standard choice theory assumes procedure invariance: two equally valid ways of
+measuring the same preference should point the same way. Preference reversals,
+in which people choose one gamble but assign a higher price to another, violate
+this assumption and are among the most durable findings in behavioural decision
+research. A separate literature shows that people are largely blind to their own
+biases. This report brings the two together and asks a question that sits between
+them: decision by decision, can people tell which of their own choices are about
+to reverse? In an online experiment (\textit{N} = 76), participants chose between
+six pairs of gambles, rated their confidence on half of them, and later priced
+each gamble. Reversals were frequent (53\% of decisions) and overwhelmingly
+systematic: 94\% ran in the direction predicted by the compatibility account,
+which random noise cannot produce. Evidence that participants sensed their own
+reversals in advance was weak and depended on data quality. A pre-specified
+comprehension criterion excluded 30\% of participants who priced gambles above
+their maximum possible payoff, and only within the remaining sample did a modest
+resolution effect appear. Eliciting confidence did not change reversal behaviour.
+The results replicate a canonical anomaly with unusual clarity while suggesting
+that introspective access to one's own constructed preferences is limited.
+\end{abstract}
+
+\section{Introduction}
+
+People often speak as though their preferences were fixed possessions, retrieved
+on demand and reported without distortion. Research on decision making tells a
+different story. For anything beyond the simplest choices, preferences appear to
+be constructed during the act of elicitation, assembled from whatever information
+the question makes salient (Payne, Bettman, \& Johnson, 1992; Slovic, 1995). A
+direct consequence is that the method used to measure a preference can shape the
+preference itself, in violation of the principle of \textit{procedure invariance}
+that underpins rational choice theory.
+
+The clearest evidence for constructed preference is the preference reversal.
+Lichtenstein and Slovic (1971) presented participants with two gambles of similar
+expected value: a P-bet offering a high chance of a small prize and a \$-bet
+offering a low chance of a large prize. When asked to choose, most people took the
+P-bet. When asked to price the same gambles, the same people frequently placed a
+higher value on the \$-bet. Choice and pricing, two ostensibly equivalent windows
+onto the same preference, disagreed. Grether and Plott (1979) reproduced the
+effect while introducing financial incentives and closing off a long list of
+possible artefacts, which moved the phenomenon from a curiosity into a serious
+challenge for economic theory.
+
+Two features of the reversal matter for what follows. The first is its mechanism.
+Tversky, Sattath, and Slovic (1988) attribute reversals to scale compatibility:
+when the response is expressed in money, as in pricing, the payoff dimension of a
+gamble is weighted more heavily because it matches the units of the answer, which
+inflates the value of the large-prize \$-bet. The second is direction. If
+reversals were merely noise arising when two gambles feel equally attractive, as
+stochastic-choice models allow (Loomes \& Sugden, 1995), they would be symmetric:
+a tie should flip either way with equal probability. The observed pattern is not
+symmetric. People choose the P-bet and price the \$-bet higher far more often than
+the reverse. Tversky, Slovic, and Kahneman (1990) treat this asymmetry as the
+signature that reversals reflect a systematic process rather than measurement
+error. The distinction is central to the present study, because it separates a
+genuine violation of procedure invariance from random indifference.
+
+A second body of work concerns how well people understand their own judgment.
+People readily identify biases in others while regarding themselves as the
+exception, a pattern known as the bias blind spot (Pronin, Lin, \& Ross, 2002;
+Scopelliti et al., 2015). One explanation is that introspection reports the
+content of thought but not the processes that produce it, so the absence of a
+felt bias is mistaken for its absence (Nisbett \& Wilson, 1977). This literature
+is built almost entirely on abstract judgment scenarios and on comparisons between
+the self and others. A related line of work examines trial-by-trial metacognition
+of reasoning errors, showing for example that more deliberative thinkers monitor
+their own likely mistakes more accurately (Mata, Ferreira, \& Sherman, 2013),
+though it addresses cognitive reflection and heuristic reasoning rather than the
+pricing of gambles. Whether people can monitor the moment-to-moment construction
+of their own economic preferences has rarely been asked.
+
+The gap between these literatures defines the question of this report. It is well
+established that people reverse, and well established that people misjudge their
+own susceptibility to bias on average. What is not known is whether people have
+any trial-level insight into their own reversals: shown a choice they are about to
+make, can they tell whether it will hold up when the same preference is measured a
+second way? This is a question of metacognitive resolution, the ability to
+discriminate one's stronger judgments from one's weaker ones, which is distinct
+from metacognitive bias, the average tendency to be over or under confident
+(Fleming \& Lau, 2014). The distinction is easy to overlook and important here:
+a person can be systematically overconfident yet still rank their own choices
+correctly, or be well calibrated on average yet unable to tell a solid choice
+from a shaky one.
+
+The construction-of-preference account gives reason to expect little resolution.
+If a preference does not exist as a stable quantity until it is elicited, there
+may be nothing stable for introspection to read, and recent evidence that
+preference strength oscillates over short intervals points the same way (Kvam,
+Busemeyer, \& Pleskac, 2021). The bias blind spot points in the same direction.
+Against this, people do have some access to decision difficulty, so weak
+resolution is not ruled out in advance. Because either outcome is informative, the
+study is designed to measure resolution rather than to confirm a prior.
+
+We test three hypotheses. H0 is a replication check: reversals should occur and
+should be directionally asymmetric rather than symmetric. H1 is the focal
+question: lower confidence in a choice should predict a higher probability that the
+choice reverses. H3 is a validity check drawn from the concern that asking about
+confidence might itself change behaviour (a demand or self-prophecy effect):
+reversal rates should not differ between choices that were rated for confidence and
+choices that were not.
+
+\section{Method}
+
+\subsection{Participants}
+The experiment was administered through Qualtrics and distributed as an anonymous
+link outside of class, following the course procedure of piloting in class and then
+running on a larger sample. Eighty-one responses were recorded. We removed three
+preview responses, two incomplete responses, and one participant who declined
+consent, leaving 76 usable participants. Assignment to the two confidence-rating
+conditions was balanced (38 per condition). Participation was voluntary, anonymous,
+and restricted to adults, and no personal or location data were collected. Prior
+familiarity with the reversal phenomenon was roughly even across the sample (yes,
+22; unsure, 30; no, 24). No financial incentives were paid, so choices and prices
+were hypothetical. This is a recognised limitation for reversal research, although
+the effect has survived the introduction of real stakes in earlier work (Grether \&
+Plott, 1979).
+
+\subsection{Design and materials}
+The design was fully within-participant. Each person evaluated six pairs of
+gambles, each pairing a P-bet against a \$-bet with closely matched expected values
+(Table~\ref{tab:bets}). Probabilities were shown as percentages and outcomes as
+gains, so that a gamble read, for example, ``95\% chance to win \euro4, otherwise
+\euro0''. Expected values were matched within each pair, and the \$-bet was set
+marginally above the P-bet in most pairs, so that a preference for the P-bet had to
+come from something other than expected value.
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Gamble pairs. In every pair, Bet A is the P-bet (safe) and Bet B is the
+\$-bet (risky).}
+\label{tab:bets}
+\begin{tabular}{cllcc}
+\toprule
+Pair & P-bet (safe) & \$-bet (risky) & EV(P) & EV(\$)\\
+\midrule
+1 & 95\% win \euro4 & 40\% win \euro10 & 3.80 & 4.00\\
+2 & 90\% win \euro6 & 35\% win \euro16 & 5.40 & 5.60\\
+3 & 85\% win \euro8 & 30\% win \euro24 & 6.80 & 7.20\\
+4 & 97\% win \euro3 & 30\% win \euro10 & 2.91 & 3.00\\
+5 & 80\% win \euro5 & 25\% win \euro16 & 4.00 & 4.00\\
+6 & 92\% win \euro7 & 33\% win \euro20 & 6.44 & 6.60\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two elicitation methods were choice and pricing. A reversal was scored whenever
+a participant chose one gamble in a pair but assigned a strictly higher selling
+price to the other. Reversals were tagged by direction: a predicted reversal meant
+choosing the P-bet and pricing the \$-bet higher, the direction implied by the
+compatibility account; an unpredicted reversal meant the opposite.
+
+\subsection{Procedure}
+The study ran in three parts. Participants first made all six choices, one pair per
+screen, in a fixed order. They then rated their confidence in three of the six
+choices on a slider from 0 (``total toss-up'') to 100 (``completely certain''),
+with the question phrased about the choice itself and making no reference to the
+pricing task that followed. Which three pairs were rated was counterbalanced across
+participants through even random assignment to condition A (pairs 1, 3, 5) or
+condition B (pairs 2, 4, 6), so that every pair appeared as rated for some
+participants and unrated for others. A short unrelated filler task separated the
+rating stage from the pricing stage. Finally, participants stated the lowest price
+at which they would sell each of the twelve gambles, shown one at a time in
+randomised order so that the two members of a pair were rarely adjacent.
+
+\subsection{Data quality and exclusions}
+Inspection of the prices revealed a comprehension problem. A selling price for a
+gamble cannot rationally exceed the gamble's best possible outcome, yet a sizeable
+minority of participants priced at least one gamble above its maximum payoff. We
+therefore set a single pre-specified exclusion rule: a participant was removed from
+the comprehending sample if they ever priced a gamble above its maximum possible
+payoff. This criterion removed 23 of 76 participants (30\%) and left a comprehending
+sample of 53. All hypotheses are reported for both the full and the comprehending
+sample, and the sensitivity of the resolution result to the exclusion is examined
+directly with a specification curve.
+
+\subsection{Analytic approach}
+Given a binary outcome measured repeatedly within participants, and a compact
+design, we favour simple tests that respect the structure of the data over more
+elaborate modelling, in keeping with the emphasis on transparency and replicability
+in this area (Simmons, Nelson, \& Simonsohn, 2011). Confirmatory tests are
+conducted at the participant level, so that each person contributes one
+observation and pseudo-replication is avoided. Directional asymmetry is tested with
+an exact binomial test on the counts of predicted and unpredicted reversals, and
+confirmed with a participant-level sign test. Resolution is summarised with the
+Type-2 area under the ROC curve (Galvin, Podd, Drga, \& Whitmore, 2003), the
+probability that a randomly chosen consistent choice was rated more confidently
+than a randomly chosen reversed one, where 0.5
+indicates no metacognitive insight; its confidence interval is obtained by a
+bootstrap that resamples participants rather than trials. Reactivity is tested with
+a paired Wilcoxon signed-rank test on each participant's reversal rate for rated
+versus unrated pairs. Robustness of the resolution result across reasonable
+exclusion rules is displayed with a specification curve (Simonsohn, Simmons, \&
+Nelson, 2020). A mixed-effects logistic regression is reported once, as a
+sensitivity check, and is not treated as primary evidence. Analyses were run in R.
+
+\section{Results}
+
+\subsection{H0: reversals occur and are directional}
+Reversals were common and strongly one-sided. In the full sample, 53\% of the 456
+choice-price pairings reversed. Of the 242 reversals, 227 (94\%) ran in the
+predicted direction and only 15 in the reverse direction, far from the even split
+expected under noise (exact binomial test, \textit{p} < .0001). The asymmetry was
+not an artefact of pooling across people: among the 64 participants who reversed at
+all, 58 reversed more often in the predicted than the unpredicted direction
+(sign test, \textit{p} < .0001). The comprehending sample showed the same picture
+(55\% reversal rate; 164 versus 11 reversals, 94\% predicted, \textit{p} < .0001;
+43 of 48 participants, \textit{p} < .0001). Figure~\ref{fig:asym} presents the
+distribution of outcomes. Because indifference-driven noise would flip in either
+direction with equal probability, an asymmetry of this size is difficult to
+attribute to measurement error and is consistent with the compatibility account of
+a systematic reversal.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.72\linewidth]{../figures/1_asymmetry.png}
+\caption{Reversal outcomes by type. The predicted direction dominates the
+unpredicted direction by roughly fifteen to one.}
+\label{fig:asym}
+\end{figure}
+
+\subsection{H1: weak and specification-dependent resolution}
+Evidence that participants anticipated their own reversals was, at best, modest. In
+the full sample there was no reliable effect. Mean confidence was only slightly
+higher for choices that held than for choices that reversed (73.2 versus 69.7), the
+Type-2 AUROC was 0.554 with a 95\% bootstrap interval of [0.459, 0.647] that
+includes 0.5, and a participant-level sign test was non-significant (23 of 34
+mixed-outcome participants were less confident on their reversed choices,
+\textit{p} = .058).
+
+The comprehending sample produced a larger effect. Confidence was 76.5 for
+consistent choices and 67.6 for reversed choices, and the Type-2 AUROC rose to
+0.617 with a 95\% interval of [0.505, 0.719] that only just excludes 0.5
+(Figure~\ref{fig:res}). This result is fragile in two respects. First, the coarser
+participant-level sign test remained non-significant (16 of 25, \textit{p} = .23).
+Second, the specification curve in Figure~\ref{fig:spec} shows that the AUROC
+exceeds 0.5 only under exclusion rules that include the comprehension criterion;
+under the full sample and under exclusions based on speed, response caps, or flat
+confidence, the interval includes 0.5. The resolution effect therefore rests on the
+single comprehension exclusion and does not hold across specifications. We read H1
+conservatively: the data offer suggestive rather than firm evidence of resolution,
+and are broadly consistent with the view that people have limited reliable insight
+into which of their own constructed preferences will reverse.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.62\linewidth]{../figures/2_resolution.png}
+\caption{Confidence on reversed versus consistent choices, comprehending sample.
+Confidence was lower on choices that later reversed, though the effect is small.}
+\label{fig:res}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.82\linewidth]{../figures/3_specification_curve.png}
+\caption{Specification curve for the resolution effect. Type-2 AUROC with
+participant-clustered bootstrap intervals across exclusion rules. The effect
+separates from 0.5 only when the comprehension exclusion is applied.}
+\label{fig:spec}
+\end{figure}
+
+\subsection{H3: no evidence of reactivity}
+Because each participant rated only three of six pairs, the unrated pairs provide a
+within-participant control for the possibility that asking about confidence altered
+behaviour. Reversal rates for rated and unrated pairs did not differ (full sample:
+54.4\% versus 51.8\%, paired Wilcoxon signed-rank on per-participant rates,
+\textit{p} = .50; comprehending sample: 57.2\% versus 52.8\%, \textit{p} = .36).
+The absence of a difference is the desired result: the act of measuring confidence
+did not distort the reversal behaviour it was meant to describe, which supports the
+validity of the H1 analysis.
+
+\subsection{Sensitivity check}
+A mixed-effects logistic regression of reversal on standardised confidence with a
+participant random intercept, fitted on the comprehending sample, returned an odds
+ratio of 0.57 per standard deviation (\textit{p} = .038) in the same direction as
+the participant-level tests. The model is reported for completeness. Because it is
+more powerful than, and is not corroborated by, the conservative participant-level
+sign test, we do not treat its \textit{p} value as independent evidence for
+resolution.
+
+\section{Discussion}
+
+The experiment delivers one firm result and one carefully qualified one. The firm
+result is the reversal itself. More than half of all decisions violated procedure
+invariance, and the violations were overwhelmingly directional, with predicted
+reversals outnumbering unpredicted ones by about fifteen to one. This asymmetry is
+the part of the pattern that a pure noise account cannot reproduce, and it
+reproduces the classic finding with a clarity that is unusual for a student sample
+and hypothetical stakes. On its own it is a clean demonstration that preferences
+here were constructed rather than read off, and that the construction depended on
+whether the question asked for a choice or a price.
+
+The qualified result concerns metacognition. Taken as a whole, the data provide
+little firm evidence that people can tell in advance which of their own choices will
+reverse. A modest resolution effect emerges only after excluding the participants
+who did not understand the pricing task, and even then it does not survive the
+coarser participant-level test or the change of specification. Rather than force a
+verdict, we read this as consistent with the long-standing view that introspective
+access to one's own mental processes is limited (Nisbett \& Wilson, 1977), while
+leaving open the possibility of a small effect that a better-powered design would
+detect. Both
+readings are informative for the theory that motivated the study.
+
+The comprehension failure is itself a finding worth stating plainly. Nearly a third
+of participants priced at least one gamble above its largest possible payoff, an
+error that has no coherent interpretation and that signals a basic misunderstanding
+of the selling-price task. Monetary-equivalent elicitation is a standard tool in
+reversal research, and this rate of failure is a reminder that such measurements
+carry substantial error, in line with recent evidence that reducing measurement
+error changes the conclusions drawn from economic tasks (Wang \& Navarro-Martinez,
+2023). Consistent with this, Bostic, Herrnstein, and Luce (1990) showed that
+eliciting values through choice-based indifference matching, rather than direct
+pricing, sharply reduces reversals, which suggests that monetary-equivalent pricing
+is an unusually demanding and error-prone task for participants. For the present
+study, the practical consequence is that a resolution effect was detectable only
+once the noisiest respondents were removed.
+
+Several limitations bound these conclusions. Stakes were hypothetical and the
+sample was recruited online, so the usual questions about the external validity of
+laboratory-style measures apply (Galizzi \& Navarro-Martinez, 2019), although the
+reversal has previously withstood real incentives. Each participant rated only three
+choices, which rules out per-person metacognitive measurement and limits the study
+to group-level resolution. The indifference account of H1 was addressed only through
+the directional asymmetry at the aggregate level, since the natural individual-level
+control, the gap between the two prices, is itself contaminated by the pricing
+measure that defines a reversal. The clearest next step is to separate genuine
+introspection from the mere detection of indifference by measuring indifference
+independently. Repeating each choice several times would yield an objective index of
+how close a pair sits to indifference, drawn from choice alone, against which the
+confidence signal could be tested. A design of that kind, combined with more rated
+trials per participant, would turn the suggestive resolution result reported here
+into a test the present data cannot decisively provide.
+
+In sum, people in this study reversed their preferences readily and systematically,
+and showed at most a faint ability to foresee doing so. The reversal was theirs to
+observe, yet largely a stranger to them.
+
+\section*{References}
+\begin{apalist}
+Bostic, R., Herrnstein, R. J., \& Luce, R. D. (1990). The effect on the preference-reversal phenomenon of using choice indifferences. \textit{Journal of Economic Behavior \& Organization, 13}(2), 193--212. \url{https://doi.org/10.1016/0167-2681(90)90086-S}
+
+Fleming, S. M., \& Lau, H. C. (2014). How to measure metacognition. \textit{Frontiers in Human Neuroscience, 8}, 443. \url{https://doi.org/10.3389/fnhum.2014.00443}
+
+Galizzi, M. M., \& Navarro-Martinez, D. (2019). On the external validity of social preference games: A systematic lab-field study. \textit{Management Science, 65}(3), 976--1002. \url{https://doi.org/10.1287/mnsc.2017.2908}
+
+Galvin, S. J., Podd, J. V., Drga, V., \& Whitmore, J. (2003). Type 2 tasks in the theory of signal detectability: Discrimination between correct and incorrect decisions. \textit{Psychonomic Bulletin \& Review, 10}(4), 843--876. \url{https://doi.org/10.3758/BF03196546}
+
+Grether, D. M., \& Plott, C. R. (1979). Economic theory of choice and the preference reversal phenomenon. \textit{American Economic Review, 69}(4), 623--638.
+
+Kvam, P. D., Busemeyer, J. R., \& Pleskac, T. J. (2021). Temporal oscillations in preference strength provide evidence for an open system model of constructed preference. \textit{Scientific Reports, 11}, 8169. \url{https://doi.org/10.1038/s41598-021-87659-0}
+
+Lichtenstein, S., \& Slovic, P. (1971). Reversals of preference between bids and choices in gambling decisions. \textit{Journal of Experimental Psychology, 89}(1), 46--55.
+
+Loomes, G., \& Sugden, R. (1995). Incorporating a stochastic element into decision theories. \textit{European Economic Review, 39}(3--4), 641--648. \url{https://doi.org/10.1016/0014-2921(94)00071-7}
+
+Mata, A., Ferreira, M. B., \& Sherman, S. J. (2013). The metacognitive advantage of deliberative thinkers: A dual-process perspective on overconfidence. \textit{Journal of Personality and Social Psychology, 105}(3), 353--375. \url{https://doi.org/10.1037/a0033640}
+
+Nisbett, R. E., \& Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. \textit{Psychological Review, 84}(3), 231--259. \url{https://doi.org/10.1037/0033-295X.84.3.231}
+
+Payne, J. W., Bettman, J. R., \& Johnson, E. J. (1992). Behavioral decision research: A constructive processing perspective. \textit{Annual Review of Psychology, 43}, 87--131. \url{https://doi.org/10.1146/annurev.ps.43.020192.000511}
+
+Pronin, E., Lin, D. Y., \& Ross, L. (2002). The bias blind spot: Perceptions of bias in self versus others. \textit{Personality and Social Psychology Bulletin, 28}(3), 369--381.
+
+Scopelliti, I., Morewedge, C. K., McCormick, E., Min, H. L., Lebrecht, S., \& Kassam, K. S. (2015). Bias blind spot: Structure, measurement, and consequences. \textit{Management Science, 61}(10), 2468--2486. \url{https://doi.org/10.1287/mnsc.2014.2096}
+
+Simmons, J. P., Nelson, L. D., \& Simonsohn, U. (2011). False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. \textit{Psychological Science, 22}(11), 1359--1366. \url{https://doi.org/10.1177/0956797611417632}
+
+Simonsohn, U., Simmons, J. P., \& Nelson, L. D. (2020). Specification curve analysis. \textit{Nature Human Behaviour, 4}(11), 1208--1214. \url{https://doi.org/10.1038/s41562-020-0912-z}
+
+Slovic, P. (1995). The construction of preference. \textit{American Psychologist, 50}(5), 364--371.
+
+Tversky, A., Sattath, S., \& Slovic, P. (1988). Contingent weighting in judgment and choice. \textit{Psychological Review, 95}(3), 371--384.
+
+Tversky, A., Slovic, P., \& Kahneman, D. (1990). The causes of preference reversal. \textit{American Economic Review, 80}(1), 204--217.
+
+Wang, X., \& Navarro-Martinez, D. (2023). Increasing the external validity of social preference games by reducing measurement error. \textit{Games and Economic Behavior, 141}, 261--285.
+\end{apalist}
+
+\end{document}
