@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the paper."
+title: "The Stranger Within: Can People Anticipate Their Own Preference Reversals?"
+authors:
+  - family-names: Hassan
+    given-names: Omar
+    affiliation: Barcelona School of Economics
+type: software
+date-released: 2026-07-13
+url: "https://github.com/omarhass03/stranger-within"
+preferred-citation:
+  type: unpublished
+  title: "The Stranger Within: Can People Anticipate Their Own Preference Reversals?"
+  authors:
+    - family-names: Hassan
+      given-names: Omar
+  year: 2026
+  notes: "Course research paper, Behavioural Decision Making II, Barcelona School of Economics; revised November 2026."

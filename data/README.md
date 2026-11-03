@@ -1,6 +1,6 @@
 # Data codebook
 
-`stranger_within_deidentified.csv` — one row per response, Qualtrics wide
+`stranger_within_deidentified.csv`: one row per response, Qualtrics wide
 format. The first two rows after the header are Qualtrics metadata (question
 text and import IDs); the analysis script drops them on load.
 

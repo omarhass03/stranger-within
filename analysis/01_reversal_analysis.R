@@ -112,7 +112,8 @@ trials <- map_dfr(1:6, function(pair_idx) {
   ) %>%
   filter(!is.na(reversal))
 
-# Pre-specified exclusion: a participant is dropped if they ever priced a
+# Comprehension exclusion, set after inspecting the prices; every result is
+# reported with and without it. A participant is dropped if they ever priced a
 # gamble above its maximum possible payoff (a comprehension failure).
 excluded_ids <- trials %>%
   group_by(id) %>%
